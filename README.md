@@ -1,1 +1,1 @@
-Traditional gomoku engine
+Traditional gomoku engine with GUI
